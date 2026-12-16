@@ -42,14 +42,14 @@
                 {
                     "type": "archive",
                     "only-arches": ["x86_64"],
-                    "url": "https://download.swift.org/swift-6.4.3-release/fedora41/swift-6.4.3-RELEASE/swift-6.4.3-RELEASE-fedora41.tar.gz",
-                    "sha256": "689d6d568fcff9d9c0ff724c8884d52704f828028d4a82dd16d63f42e69bf48b"
+                    "url": "https://download.swift.org/swift-6.4.4-release/fedora41/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-fedora41.tar.gz",
+                    "sha256": "88240d339202f0f23b54248e8837786401e221b622e68fb497b93c2c4cd83a07"
                 },
                 {
                     "type": "archive",
                     "only-arches": ["aarch64"],
-                    "url": "https://download.swift.org/swift-6.4.3-release/fedora41-aarch64/swift-6.4.3-RELEASE/swift-6.4.3-RELEASE-fedora41-aarch64.tar.gz",
-                    "sha256": "c6b2537047370fa7db373480b8c9eea444157e750316f05789bce840eb2c5e42"
+                    "url": "https://download.swift.org/swift-6.4.4-release/fedora41-aarch64/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-fedora41-aarch64.tar.gz",
+                    "sha256": "327fab560d7532f1a8eff840b8102b9e9429c967ab1dd675e50b388851e4ac2d"
                 },
                 {
                     "type": "file",
